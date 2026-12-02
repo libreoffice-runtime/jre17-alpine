@@ -1,0 +1,5 @@
+.DS_Store
+*.swp
+*~
+# Keep proprietary overlays out of public clones
+fonts/custom/private/
