@@ -34,6 +34,7 @@ RUN apk add --no-cache \
     p11-kit-trust=0.26.2-r0 \
     sqlite-libs=3.53.4-r0 \
     zlib=1.4-r0 \
+    dbus-libs=1.16.6-r0 \
     && fc-cache -fv
 
 # Prefer Noto Ethiopic for serif/sans when Amharic (and related) text is present.
