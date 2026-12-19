@@ -24,15 +24,16 @@ RUN apk add --no-cache \
     openssl=3.5.10-r0 \
     libcrypto3=3.5.10-r0 \
     libssl3=3.5.10-r0 \
-    busybox=1.37.0-r31 \
-    busybox-binsh=1.37.0-r31 \
-    ssl_client=1.37.0-r31 \
+    busybox=1.37.0-r34 \
+    busybox-binsh=1.37.0-r34 \
+    ssl_client=1.37.0-r34 \
+    cups-libs=2.4.21-r0 \
     libfontenc=1.1.10-r0 \
     musl=1.2.5-r24 \
     musl-utils=1.2.5-r24 \
     p11-kit=0.26.2-r0 \
     p11-kit-trust=0.26.2-r0 \
-    sqlite-libs=3.53.4-r0 \
+    sqlite-libs=3.54.1-r1 \
     zlib=1.4-r0 \
     dbus-libs=1.16.6-r0 \
     && fc-cache -fv
